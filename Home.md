@@ -10,7 +10,7 @@ Phase IV: https://github.com/TCNJ-degoodj/project-group14/blob/main/docs/Phase%2
 Phase VII:
 
 
-Phase IIb video: https://www.youtube.com/watch?v=g6f-rdHhiqU
+Phase IIb video: https://www.youtube.com/watch?v=gOdEiS-2Cjc&ab_channel=BrianDeLorenzo
 
 Phase Vb video: https://youtu.be/OxskS9NBww0?si=dEu96_yN_MHaeIJB
 
